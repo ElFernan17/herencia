@@ -4,13 +4,41 @@ public class Padre {
 
 	private int defectos;
 	private int virtudes;
+	private int juguetes;
+	private double totalAhorrado;
+	
+	public Padre (int defectos, int virtudes, int juguetes) {
+		
+		this.defectos = defectos;
+		this.virtudes = virtudes;
+		this.juguetes = juguetes;
+		
+	}
 	
 	public String toString() {
 		
 		
-		return "Defectos: " + defectos + " Virtudes: " + virtudes;
+		return "Defectos: " + defectos + " Virtudes: " + virtudes + " Juguetes: " + juguetes + " Total Ahorrado: " + totalAhorrado;
 	}
 	
+	
+	
+	public int getJuguetes() {
+		return juguetes;
+	}
+
+	public void setJuguetes(int juguetes) {
+		this.juguetes = juguetes;
+	}
+
+	public double getTotalAhorrado() {
+		return totalAhorrado;
+	}
+
+	public void setTotalAhorrado(double totalAhorrado) {
+		this.totalAhorrado = totalAhorrado;
+	}
+
 	public int getDefectos() {
 		return defectos;
 	}
@@ -37,6 +65,11 @@ public class Padre {
 		
 	}
 	
+	public void ahorrar(double monto) {
+		
+		totalAhorrado += monto;
+		
+	}
 	
 	
 }

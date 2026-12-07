@@ -11,7 +11,7 @@ public class TestArrayList {
 
 		ArrayList<Hija> ListaDeHijas = new ArrayList<Hija>();
 		
-		Hija hija1 = new Hija();
+		Hija hija1 = new Hija(3,3,3);
 		
 		hija1.setVirtudes(5);
 		hija1.setDefectos(2);
@@ -19,7 +19,7 @@ public class TestArrayList {
 		ListaDeHijas.add(hija1);
 		
 		
-		Hija hija2 = new Hija();
+		Hija hija2 = new Hija(3,3,3);
 		
 		hija2.setVirtudes(5);
 		hija2.setDefectos(2);
@@ -27,7 +27,7 @@ public class TestArrayList {
 		ListaDeHijas.add(hija2);
 		
 		
-		Hija hija3 = new Hija();
+		Hija hija3 = new Hija(3,3,3);
 		
 		hija3.setVirtudes(5);
 		hija3.setDefectos(2);

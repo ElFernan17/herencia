@@ -6,7 +6,7 @@ public class TestToString {
 
 	public static void main(String[] args) {
 		
-		Padre padre = new Padre();
+		Padre padre = new Padre(3,3,3);
 
 		System.out.println(padre);
 		
