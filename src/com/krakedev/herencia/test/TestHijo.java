@@ -6,7 +6,7 @@ public class TestHijo {
 
 	public static void main(String[] args) {
 
-		Hijo hijo = new Hijo(3, 6, 7);
+		Hijo hijo = new Hijo(3, 6, 7, "Fernando");
 		
 		System.out.println(hijo);
 

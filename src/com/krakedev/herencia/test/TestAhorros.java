@@ -9,7 +9,7 @@ public class TestAhorros {
 	public static void main(String[] args) {
 
 		
-		Padre padre = new Padre(3, 5, 3);
+		Padre padre = new Padre(3, 5, 3, "Pedro");
 		
 		padre.ahorrar(10);
 		
@@ -17,7 +17,7 @@ public class TestAhorros {
 		
 		
 		
-		Hija hija= new Hija(4, 2, 6);
+		Hija hija= new Hija(4, 2, 6, "Miranda");
 		
 		hija.ahorrar(10);
 		
@@ -25,7 +25,7 @@ public class TestAhorros {
 		
 		
 		
-		Hijo hijo = new Hijo(8, 3, 7);
+		Hijo hijo = new Hijo(8, 3, 7, "Fernando");
 		
 		hijo.ahorrar(10);
 		
